@@ -192,6 +192,7 @@ npx playwright test
 
 ## 참고 문서
 
+- [초기 기획서 (PJT 07)](docs/history/initial-plan.md) — 원가·재고·수익률 중심의 초기 서비스 구상
 - [BOSSPROFIT_DEVELOPMENT_PLAN.md](BOSSPROFIT_DEVELOPMENT_PLAN.md)
 - [BOSSPROFIT_MASTER_REPORT.md](BOSSPROFIT_MASTER_REPORT.md)
 - [bossprofit/DATA_PIPELINE.md](bossprofit/DATA_PIPELINE.md)
